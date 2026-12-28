@@ -1,11 +1,11 @@
 {
-  "name": "Jobs Portal",
-  "short_name": "Jobs",
-  "description": "Private 2026 career pipeline and application tracker.",
+  "name": "Career Journal",
+  "short_name": "Journal",
+  "description": "Private 2026 executive career journal and opportunity tracker.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F8F5F0",
-  "theme_color": "#F8F5F0",
+  "background_color": "#FCFDFD",
+  "theme_color": "#FCFDFD",
   "icons": [
     {
       "src": "/icon-192.png",

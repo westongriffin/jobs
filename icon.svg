@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#FCFDFD"/>
-  <rect x="14" y="14" width="484" height="484" rx="100" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="6"/>
-  <circle cx="256" cy="256" r="144" fill="#EEF3FC" stroke="#1B448C" stroke-opacity="0.16" stroke-width="4"/>
-  <text x="256" y="302" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="184" font-weight="600" fill="#1B448C" letter-spacing="-6">CJ</text>
-  <circle cx="352" cy="160" r="18" fill="#C4362C"/>
+  <rect width="512" height="512" rx="116" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="480" height="480" rx="102" fill="#F7F9FC" stroke="#E6ECF5" stroke-width="6"/>
+  <rect x="108" y="108" width="296" height="296" rx="76" fill="#234DF0"/>
+  <text x="256" y="302" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="162" font-weight="800" fill="#FFFFFF" letter-spacing="-8">CJ</text>
+  <circle cx="386" cy="126" r="36" fill="#E12D39" stroke="#FFFFFF" stroke-width="12"/>
 </svg>

@@ -1,11 +1,11 @@
 {
   "name": "Career Journal",
   "short_name": "Journal",
-  "description": "Private 2026 executive career journal and opportunity tracker.",
+  "description": "Private executive career journal and opportunity tracker.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FCFDFD",
-  "theme_color": "#FCFDFD",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
   "icons": [
     {
       "src": "/icon-192.png",
